@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next:*)",
+      "Bash(xxd \"C:/Users/Amith/Desktop/DBMS Project 1/app/category/page.jsx\")"
+    ]
+  }
+}
